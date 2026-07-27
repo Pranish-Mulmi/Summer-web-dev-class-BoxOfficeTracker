@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: BoxOfficeTracker
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        value: mongodb+srv://pranishmulmi09_db_user:nwO830pMXEEr9e4n@cluster0.m09tgog.mongodb.net/BoxOfficeTracker?appName=Cluster0
+      - key: JWT_SECRET
+        value: kKkrCZNlOincI204ImWkzDfLoKuaHvo5JctA51FKqnV
+      - key: CORS_ORIGIN
+        value: http://localhost:5173,https://boxofficetracker.onrender.com # or your frontend URL
