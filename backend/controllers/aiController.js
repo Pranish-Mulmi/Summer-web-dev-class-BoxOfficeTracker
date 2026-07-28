@@ -1,6 +1,12 @@
 import { GoogleGenAI } from "@google/genai";
 import Movie from "../models/Movie.js";
 
+if (!process.env.GEMINI_API_KEY) {
+  console.warn(
+    "GEMINI_API_KEY is missing — AI insights will fail until it's set.",
+  );
+}
+
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 export async function getInsights(req, res) {
