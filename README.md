@@ -2,6 +2,26 @@
 
 Full-stack MERN app: React + Vite + Tailwind frontend, Express + MongoDB backend with JWT auth.
 
+## Product walkthrough
+
+### Landing page
+
+BoxOffice Tracker opens with a movie-financial-analytics landing page that introduces the app’s core value: tracking box-office performance like a studio executive. Visitors can log in, create an account, or browse movies before signing up. The feature cards highlight ROI tracking, financial analytics, AI market insights, and user-owned movie contributions.
+
+![BoxOffice Tracker landing page](./frontend/images/landing.png)
+
+### Home dashboard
+
+After sign-in, the home dashboard surfaces real-time analytics at a glance. It features the top-performing movie, its budget, revenue, profit, and ROI, plus summary cards for the total movie count, profitability rate, average ROI, and other financial metrics. Users can also open **My Movies** to manage their own contributions.
+
+![BoxOffice Tracker home dashboard](./frontend/images/home.png)
+
+### AI-generated box-office insights
+
+The **AI Market Insights** panel uses Gemini to turn the app’s aggregated box-office data into clear, evidence-backed observations. Selecting **Generate Insights** can reveal genre revenue leaders, unusual ROI trends by year, and underperforming genres, with the supporting figures shown alongside each insight.
+
+![AI-generated box-office revenue insights](./frontend/images/ai-insights.png)
+
 ## Structure
 
 ```
